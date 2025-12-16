@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello World DApp</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World DApp</h1>
+        
+        <div class="card">
+            <h3>Connexion</h3>
+            <p id="status">🔗 Connectez-vous...</p>
+            <p>Compte: <span id="account">-</span></p>
+        </div>
+
+        <div class="card">
+            <h3>Contrat HelloWorld</h3>
+            <p>Adresse: <code id="contractAddr">0x1261D4dEb718a94d5C0DA1114A50Fa8557Ab9069</code></p>
+            
+            <div class="value-box">
+                <h4>Nom actuel :</h4>
+                <div id="currentName" class="big-value">Chargement...</div>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="newName" placeholder="Votre nom">
+                <button id="updateBtn">Mettre à jour</button>
+            </div>
+
+            <p id="txStatus">Prêt</p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
